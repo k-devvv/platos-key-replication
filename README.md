@@ -1,28 +1,61 @@
-﻿# Plato's Key Replication (`D:\plato_key`)
+﻿# Plato's Key Replication & Cross-Model Key Transfer Skill
 
-Closed-form semi-orthogonal rotation + global scale for cross-LLM factual key transfer on 6 GB VRAM.
+Closed-form semi-orthogonal Procrustes rotation + global Frobenius scale for transferring factual subject keys between frozen LLMs under strict **6 GB VRAM** constraints (validated on `Qwen/Qwen2.5-0.5B` → `Qwen/Qwen2.5-1.5B` on CounterFact).
 
-## Environment Setup (`D:\` Only)
+![Plato's Key Cross-Model Factual Key Transfer Overview](assets/platos_key_overview.png)
 
-```powershell
-$env:HF_HOME = "D:\hf_cache"
-$env:HF_DATASETS_CACHE = "D:\hf_cache\datasets"
-$env:TORCH_HOME = "D:\torch_cache"
-$env:PIP_CACHE_DIR = "D:\pip_cache"
-$env:TMP = "D:\tmp"
-$env:TEMP = "D:\tmp"
+---
+
+## How It Works
+
+```mermaid
+flowchart LR
+    A["1. Donor Model (Qwen2.5-0.5B)<br/>Extract last subject token at Layer 5<br/>(d = 896) -> unload VRAM"] --> B["2. Closed-Form Map (Fit A)<br/>Center & thin SVD: R = U V^T<br/>Scale s = 6.5751 (<1s CPU)"]
+    B --> C["3. Recipient Model (Qwen2.5-1.5B)<br/>Forward hook patches 1 token at Layer 9<br/>(d = 1536) -> predicts Donor answer"]
 ```
 
-## Run 300-Fact Pilot
+1. **Sequential Key Extraction (≤6 GB VRAM):** Load only the Donor (`Qwen/Qwen2.5-0.5B`), extract the hidden state at the **last subject token** (located via tokenizer `offset_mapping`), cache `.npy` vectors to disk, and free VRAM before loading the Recipient (`Qwen/Qwen2.5-1.5B`).
+2. **Closed-Form Procrustes Alignment:** On `N = 998` jointly recalled training facts (`60/20/20` split by unique subject), center both key matrices, compute semi-orthogonal rotation $R = U V^\top$ from thin SVD of $\tilde{Z}_B^\top \tilde{Z}_A$, and scale globally by $s = \|\tilde{Z}_B\|_F / \|\tilde{Z}_A\|_F = 6.5751$:
+
+$$\hat{z}_B = \mu_B + s \cdot R(z_A - \mu_A)$$
+
+3. **Single-Token Latent Swap:** Run the Recipient on a different subject's prompt of the same relation, overwrite **only** its last subject token at $\ell_B = 9$ with $\hat{z}_B$, and score whether top-1 next-token matches the Donor's gold answer.
+
+---
+
+## Verified Results (`Qwen/Qwen2.5-0.5B` → `Qwen/Qwen2.5-1.5B`)
+
+*Scope: CounterFact (`21,919` facts → `12` relations `≥5%` joint recall; `1,679` jointly recalled facts). Post-hoc copy-prone exclusion (`answer not in subject`) is reported on **seed 42**; the **8-seed** variance (`42–49`) is pre-exclusion. CIs are 1,000-resample fact-clustered 95% intervals.*
+
+| Evaluation Set | Transfer | Self-Swap Ceiling | Retention | Controls (`Rand` / `Shuf` / `μ_B` / `NoSwap`) |
+| :--- | :---: | :---: | :---: | :---: |
+| **Headline: Macro Post-Exclusion** (`7` rels `≥100` pairs, `N=3,545`) | **37.64%** `[34.19, 40.88]` | `43.81%` `[40.14, 47.49]` | **85.9%** | `2.25%` / `4.43%` / `2.56%` / `0.00%` |
+| **Pooled Post-Exclusion** (`N=3,545`) | **43.92%** (`1,557/3,545`) | `45.75%` (`1,622/3,545`) | **96.0%** | `2.17%` / `3.98%` / `2.34%` / `0.00%` |
+| **Pre-Exclusion Pooled** (`N=6,023`, seed 42) | `30.67%` (`1,847/6,023`) | `34.72%` (`2,091/6,023`) | `88.3%` | `1.74%` / `2.59%` / `1.66%` / `0.00%` |
+| **8-Seed Pre-Exclusion** (`42–49`, Fit A) | **mean 30.62%** (`std 2.40%`) | `33.94%–39.51%` | — | range `[26.54%, 34.34%]` |
+
+### Key Findings & Caveats
+
+- **Copy-Prone Answers:** `92` CounterFact test facts contain the gold answer inside the subject string (e.g., `"Fiat Idea" → "Fiat"`; `P176` `51/59`, `P178` `34/64`). *Hypothesis:* patching one token leaves earlier brand tokens readable in context. Excluding them lifts pooled transfer from `30.67%` → `43.92%`.
+- **Layer Depth (`2–18`):** Donor keys peak at **$\ell_A = 5$** (~21% depth), while Recipient injection plateaus across **$\ell_B = 7\text{–}14$** (~34% val) and falls off past $\ell_B \ge 15$.
+- **Fit B Deviation (`N=4,858` all train subjects):** Post-exclusion macro `36.63%` (`42.17%` pooled) — statistically indistinguishable from recall-filtered `Fit A` (`diff A−B = +1.01%` macro, `95% CI [-0.72%, +2.77%]`).
+
+---
+
+## Repository Contents
+
+- **`skills/cross-model-key-transfer/`**: Self-contained, parameterized Antigravity skill (`SKILL.md`, `config.json`, `scripts/`, `references/`) that auto-downloads CounterFact if missing.
+- **Root scripts (`run_full.py`, `full_recall_stage.py`, `diag_*.py`)**: Full CounterFact experiment and diagnostic scripts (`layers 2–18`, 8-seed sweep, copy-prone audit).
+- **`results/`**: Saved JSON outputs from the pilot, full run, and diagnostics.
+
+## Quickstart (Self-Contained Skill)
+
+From a clean working folder with CUDA `torch`, `transformers`, `accelerate`, `scipy`, `numpy`, and `tqdm` installed:
 
 ```powershell
-cd D:\plato_key
-.\.venv\Scripts\python.exe run_pipeline.py --target-facts 300 --batch-size 8 --tag pilot_300
-```
+# Full CounterFact run (seed 42, layers 2-12)
+python -B skills/cross-model-key-transfer/scripts/run_transfer.py --tag full_seed42
 
-## Run Full Dataset (`3,000+` Facts)
-
-```powershell
-cd D:\plato_key
-.\.venv\Scripts\python.exe run_pipeline.py --target-facts 0 --batch-size 8 --tag full
+# Fast 300-fact smoke test
+python -B skills/cross-model-key-transfer/scripts/run_transfer.py --target-facts 300 --min-joint-recall 0.0 --batch-size 16 --tag pilot_300
 ```
