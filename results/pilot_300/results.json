@@ -1,0 +1,708 @@
+{
+  "tag": "pilot_300",
+  "donor_model": "Qwen/Qwen2.5-0.5B",
+  "recipient_model": "Qwen/Qwen2.5-1.5B",
+  "dataset_source": "https://rome.baulab.info/data/dsets/counterfact.json",
+  "raw_relation_counts": {
+    "P30": 25,
+    "P36": 25,
+    "P37": 25,
+    "P103": 25,
+    "P1412": 25,
+    "P27": 25,
+    "P17": 25,
+    "P495": 25,
+    "P176": 25,
+    "P178": 25,
+    "P136": 25,
+    "P641": 25
+  },
+  "recall": {
+    "total_candidates": 300,
+    "donor_recalled": 55,
+    "recipient_recalled": 88,
+    "both_recalled": 48,
+    "per_relation": {
+      "P30": {
+        "total": 25,
+        "donor": 2,
+        "recipient": 4,
+        "both": 2
+      },
+      "P36": {
+        "total": 25,
+        "donor": 7,
+        "recipient": 8,
+        "both": 5
+      },
+      "P37": {
+        "total": 25,
+        "donor": 7,
+        "recipient": 12,
+        "both": 6
+      },
+      "P103": {
+        "total": 25,
+        "donor": 9,
+        "recipient": 14,
+        "both": 9
+      },
+      "P1412": {
+        "total": 25,
+        "donor": 0,
+        "recipient": 0,
+        "both": 0
+      },
+      "P27": {
+        "total": 25,
+        "donor": 7,
+        "recipient": 9,
+        "both": 6
+      },
+      "P17": {
+        "total": 25,
+        "donor": 2,
+        "recipient": 3,
+        "both": 1
+      },
+      "P495": {
+        "total": 25,
+        "donor": 0,
+        "recipient": 1,
+        "both": 0
+      },
+      "P176": {
+        "total": 25,
+        "donor": 8,
+        "recipient": 13,
+        "both": 7
+      },
+      "P178": {
+        "total": 25,
+        "donor": 10,
+        "recipient": 17,
+        "both": 9
+      },
+      "P136": {
+        "total": 25,
+        "donor": 0,
+        "recipient": 0,
+        "both": 0
+      },
+      "P641": {
+        "total": 25,
+        "donor": 3,
+        "recipient": 7,
+        "both": 3
+      }
+    }
+  },
+  "splits": {
+    "train_facts": 29,
+    "val_facts": 10,
+    "test_facts": 9,
+    "train_subjects": 29,
+    "val_subjects": 10,
+    "test_subjects": 9
+  },
+  "candidate_layers": {
+    "donor": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "recipient": [
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15
+    ]
+  },
+  "sanity_tests": {
+    "layer_b_tested": 9,
+    "self_inject_max_abs_logit_diff": 0.0,
+    "hook_changed_positions": [
+      4
+    ],
+    "target_pos": 4,
+    "offset_samples_10": [
+      {
+        "subject": "Serbia and Montenegro",
+        "prompt": "In Serbia and Montenegro, the language spoken is",
+        "token_indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "last_index": 4,
+        "seq_len": 10,
+        "decoded_subject_tokens": [
+          " Serbia",
+          " and",
+          " Mont",
+          "enegro"
+        ],
+        "decoded_span": " Serbia and Montenegro",
+        "decoded_last_token": "enegro"
+      },
+      {
+        "subject": "Dmitry Rybolovlev",
+        "prompt": "The mother tongue of Dmitry Rybolovlev is",
+        "token_indices": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "last_index": 8,
+        "seq_len": 10,
+        "decoded_subject_tokens": [
+          " Dmitry",
+          " Ry",
+          "bol",
+          "ov",
+          "lev"
+        ],
+        "decoded_span": " Dmitry Rybolovlev",
+        "decoded_last_token": "lev"
+      },
+      {
+        "subject": "Slovenia",
+        "prompt": "Slovenia belongs to the continent of",
+        "token_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "last_index": 3,
+        "seq_len": 9,
+        "decoded_subject_tokens": [
+          "S",
+          "lo",
+          "ven",
+          "ia"
+        ],
+        "decoded_span": "Slovenia",
+        "decoded_last_token": "ia"
+      },
+      {
+        "subject": "Western Cape",
+        "prompt": "The official language of Western Cape is",
+        "token_indices": [
+          4,
+          5
+        ],
+        "last_index": 5,
+        "seq_len": 7,
+        "decoded_subject_tokens": [
+          " Western",
+          " Cape"
+        ],
+        "decoded_span": " Western Cape",
+        "decoded_last_token": " Cape"
+      },
+      {
+        "subject": "IBM AP-101",
+        "prompt": "IBM AP-101, produced by",
+        "token_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "last_index": 5,
+        "seq_len": 9,
+        "decoded_subject_tokens": [
+          "IBM",
+          " AP",
+          "-",
+          "1",
+          "0",
+          "1"
+        ],
+        "decoded_span": "IBM AP-101",
+        "decoded_last_token": "1"
+      },
+      {
+        "subject": "Yasuo Kobayashi",
+        "prompt": "Yasuo Kobayashi has a citizenship from",
+        "token_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "last_index": 5,
+        "seq_len": 10,
+        "decoded_subject_tokens": [
+          "Y",
+          "as",
+          "uo",
+          " Kob",
+          "ay",
+          "ashi"
+        ],
+        "decoded_span": "Yasuo Kobayashi",
+        "decoded_last_token": "ashi"
+      },
+      {
+        "subject": "Microsoft HealthVault",
+        "prompt": "Microsoft HealthVault was created by",
+        "token_indices": [
+          0,
+          1,
+          2
+        ],
+        "last_index": 2,
+        "seq_len": 6,
+        "decoded_subject_tokens": [
+          "Microsoft",
+          " Health",
+          "Vault"
+        ],
+        "decoded_span": "Microsoft HealthVault",
+        "decoded_last_token": "Vault"
+      },
+      {
+        "subject": "Alex Rodriguez",
+        "prompt": "Alex Rodriguez is a professional",
+        "token_indices": [
+          0,
+          1
+        ],
+        "last_index": 1,
+        "seq_len": 5,
+        "decoded_subject_tokens": [
+          "Alex",
+          " Rodriguez"
+        ],
+        "decoded_span": "Alex Rodriguez",
+        "decoded_last_token": " Rodriguez"
+      },
+      {
+        "subject": "Catalonia",
+        "prompt": "In Catalonia, the language spoken is",
+        "token_indices": [
+          1
+        ],
+        "last_index": 1,
+        "seq_len": 7,
+        "decoded_subject_tokens": [
+          " Catalonia"
+        ],
+        "decoded_span": " Catalonia",
+        "decoded_last_token": " Catalonia"
+      },
+      {
+        "subject": "Eurajoki",
+        "prompt": "The official language of Eurajoki is",
+        "token_indices": [
+          4,
+          5,
+          6
+        ],
+        "last_index": 6,
+        "seq_len": 8,
+        "decoded_subject_tokens": [
+          " Eur",
+          "aj",
+          "oki"
+        ],
+        "decoded_span": " Eurajoki",
+        "decoded_last_token": "oki"
+      }
+    ]
+  },
+  "val_pairs": 8,
+  "test_pairs": 4,
+  "best_layers": {
+    "l_a": 6,
+    "l_b": 9,
+    "val_transfer_acc": 0.125
+  },
+  "map_diagnostics": {
+    "scale": 6.426941708061035,
+    "orth_err": 4.4515383259067905e-14
+  },
+  "test_metrics": {
+    "transfer_acc": 0.0,
+    "self_swap_acc": 0.25,
+    "retention": 0.0,
+    "random_orth_control_acc": 0.0,
+    "shuffled_pair_control_acc": 0.0
+  },
+  "per_relation_test": {
+    "P176": {
+      "pairs": 2,
+      "transfer_acc": 0.0,
+      "self_swap_acc": 0.0,
+      "retention": 0.0
+    },
+    "P37": {
+      "pairs": 2,
+      "transfer_acc": 0.0,
+      "self_swap_acc": 0.5,
+      "retention": 0.0
+    }
+  },
+  "val_layer_sweep": [
+    {
+      "layer_a": 2,
+      "layer_b": 3,
+      "val_transfer_acc": 0.0,
+      "scale": 13.417094133515613,
+      "orth_err": 4.3938180851731794e-14
+    },
+    {
+      "layer_a": 4,
+      "layer_b": 3,
+      "val_transfer_acc": 0.0,
+      "scale": 6.366130985595054,
+      "orth_err": 4.477007929062023e-14
+    },
+    {
+      "layer_a": 6,
+      "layer_b": 3,
+      "val_transfer_acc": 0.0,
+      "scale": 6.27184211043881,
+      "orth_err": 4.518377733735693e-14
+    },
+    {
+      "layer_a": 8,
+      "layer_b": 3,
+      "val_transfer_acc": 0.0,
+      "scale": 6.271070439497639,
+      "orth_err": 4.458515463826014e-14
+    },
+    {
+      "layer_a": 10,
+      "layer_b": 3,
+      "val_transfer_acc": 0.0,
+      "scale": 6.270934486782435,
+      "orth_err": 4.4753713322488085e-14
+    },
+    {
+      "layer_a": 12,
+      "layer_b": 3,
+      "val_transfer_acc": 0.0,
+      "scale": 6.27016976758234,
+      "orth_err": 4.462331742279382e-14
+    },
+    {
+      "layer_a": 14,
+      "layer_b": 3,
+      "val_transfer_acc": 0.0,
+      "scale": 6.268401694672085,
+      "orth_err": 4.455627907131949e-14
+    },
+    {
+      "layer_a": 2,
+      "layer_b": 5,
+      "val_transfer_acc": 0.0,
+      "scale": 13.75630798826137,
+      "orth_err": 4.479261684723643e-14
+    },
+    {
+      "layer_a": 4,
+      "layer_b": 5,
+      "val_transfer_acc": 0.0,
+      "scale": 6.527080876081829,
+      "orth_err": 4.463607385366269e-14
+    },
+    {
+      "layer_a": 6,
+      "layer_b": 5,
+      "val_transfer_acc": 0.0,
+      "scale": 6.430408169338573,
+      "orth_err": 4.5673674698097735e-14
+    },
+    {
+      "layer_a": 8,
+      "layer_b": 5,
+      "val_transfer_acc": 0.0,
+      "scale": 6.429616988846978,
+      "orth_err": 4.5167072152462246e-14
+    },
+    {
+      "layer_a": 10,
+      "layer_b": 5,
+      "val_transfer_acc": 0.0,
+      "scale": 6.429477598946036,
+      "orth_err": 4.488839545812342e-14
+    },
+    {
+      "layer_a": 12,
+      "layer_b": 5,
+      "val_transfer_acc": 0.0,
+      "scale": 6.428693545950928,
+      "orth_err": 4.458339172797499e-14
+    },
+    {
+      "layer_a": 14,
+      "layer_b": 5,
+      "val_transfer_acc": 0.0,
+      "scale": 6.426880772241723,
+      "orth_err": 4.4585066883185535e-14
+    },
+    {
+      "layer_a": 2,
+      "layer_b": 7,
+      "val_transfer_acc": 0.0,
+      "scale": 13.751857724137981,
+      "orth_err": 4.441298719744681e-14
+    },
+    {
+      "layer_a": 4,
+      "layer_b": 7,
+      "val_transfer_acc": 0.0,
+      "scale": 6.524969318687354,
+      "orth_err": 4.490836558283293e-14
+    },
+    {
+      "layer_a": 6,
+      "layer_b": 7,
+      "val_transfer_acc": 0.0,
+      "scale": 6.428327886256865,
+      "orth_err": 4.48654436215504e-14
+    },
+    {
+      "layer_a": 8,
+      "layer_b": 7,
+      "val_transfer_acc": 0.0,
+      "scale": 6.427536961717823,
+      "orth_err": 4.452865433614874e-14
+    },
+    {
+      "layer_a": 10,
+      "layer_b": 7,
+      "val_transfer_acc": 0.0,
+      "scale": 6.427397616910512,
+      "orth_err": 4.5594430557725937e-14
+    },
+    {
+      "layer_a": 12,
+      "layer_b": 7,
+      "val_transfer_acc": 0.0,
+      "scale": 6.426613817562161,
+      "orth_err": 4.444783908088621e-14
+    },
+    {
+      "layer_a": 14,
+      "layer_b": 7,
+      "val_transfer_acc": 0.0,
+      "scale": 6.424801630298229,
+      "orth_err": 4.4721836302847755e-14
+    },
+    {
+      "layer_a": 2,
+      "layer_b": 9,
+      "val_transfer_acc": 0.0,
+      "scale": 13.748892330078027,
+      "orth_err": 4.4476818885252004e-14
+    },
+    {
+      "layer_a": 4,
+      "layer_b": 9,
+      "val_transfer_acc": 0.0,
+      "scale": 6.52356230113037,
+      "orth_err": 4.483040618522643e-14
+    },
+    {
+      "layer_a": 6,
+      "layer_b": 9,
+      "val_transfer_acc": 0.125,
+      "scale": 6.426941708061035,
+      "orth_err": 4.4515383259067905e-14
+    },
+    {
+      "layer_a": 8,
+      "layer_b": 9,
+      "val_transfer_acc": 0.0,
+      "scale": 6.42615095407371,
+      "orth_err": 4.42381162024121e-14
+    },
+    {
+      "layer_a": 10,
+      "layer_b": 9,
+      "val_transfer_acc": 0.0,
+      "scale": 6.42601163931414,
+      "orth_err": 4.5111812863209706e-14
+    },
+    {
+      "layer_a": 12,
+      "layer_b": 9,
+      "val_transfer_acc": 0.0,
+      "scale": 6.425228008981058,
+      "orth_err": 4.5255719019363634e-14
+    },
+    {
+      "layer_a": 14,
+      "layer_b": 9,
+      "val_transfer_acc": 0.0,
+      "scale": 6.423416212489737,
+      "orth_err": 4.5000759777796184e-14
+    },
+    {
+      "layer_a": 2,
+      "layer_b": 11,
+      "val_transfer_acc": 0.0,
+      "scale": 13.74628473557877,
+      "orth_err": 4.49368947504035e-14
+    },
+    {
+      "layer_a": 4,
+      "layer_b": 11,
+      "val_transfer_acc": 0.0,
+      "scale": 6.522325051993232,
+      "orth_err": 4.43079120799194e-14
+    },
+    {
+      "layer_a": 6,
+      "layer_b": 11,
+      "val_transfer_acc": 0.0,
+      "scale": 6.425722783842077,
+      "orth_err": 4.4331452438969005e-14
+    },
+    {
+      "layer_a": 8,
+      "layer_b": 11,
+      "val_transfer_acc": 0.0,
+      "scale": 6.424932179827978,
+      "orth_err": 4.4769253507956375e-14
+    },
+    {
+      "layer_a": 10,
+      "layer_b": 11,
+      "val_transfer_acc": 0.0,
+      "scale": 6.424792891490639,
+      "orth_err": 4.463455621931277e-14
+    },
+    {
+      "layer_a": 12,
+      "layer_b": 11,
+      "val_transfer_acc": 0.0,
+      "scale": 6.424009409779722,
+      "orth_err": 4.42404208936725e-14
+    },
+    {
+      "layer_a": 14,
+      "layer_b": 11,
+      "val_transfer_acc": 0.0,
+      "scale": 6.422197956911033,
+      "orth_err": 4.4466200451600397e-14
+    },
+    {
+      "layer_a": 2,
+      "layer_b": 13,
+      "val_transfer_acc": 0.0,
+      "scale": 13.744731734718345,
+      "orth_err": 4.491610206667721e-14
+    },
+    {
+      "layer_a": 4,
+      "layer_b": 13,
+      "val_transfer_acc": 0.0,
+      "scale": 6.521588185515302,
+      "orth_err": 4.44959975427387e-14
+    },
+    {
+      "layer_a": 6,
+      "layer_b": 13,
+      "val_transfer_acc": 0.0,
+      "scale": 6.424996831106183,
+      "orth_err": 4.4085642100045675e-14
+    },
+    {
+      "layer_a": 8,
+      "layer_b": 13,
+      "val_transfer_acc": 0.0,
+      "scale": 6.424206316411398,
+      "orth_err": 4.4933037483034527e-14
+    },
+    {
+      "layer_a": 10,
+      "layer_b": 13,
+      "val_transfer_acc": 0.0,
+      "scale": 6.424067043810304,
+      "orth_err": 4.4933557988104597e-14
+    },
+    {
+      "layer_a": 12,
+      "layer_b": 13,
+      "val_transfer_acc": 0.0,
+      "scale": 6.423283650614051,
+      "orth_err": 4.4414250785764477e-14
+    },
+    {
+      "layer_a": 14,
+      "layer_b": 13,
+      "val_transfer_acc": 0.0,
+      "scale": 6.421472402396139,
+      "orth_err": 4.459302465321906e-14
+    },
+    {
+      "layer_a": 2,
+      "layer_b": 15,
+      "val_transfer_acc": 0.0,
+      "scale": 13.73962522051277,
+      "orth_err": 4.484240420897661e-14
+    },
+    {
+      "layer_a": 4,
+      "layer_b": 15,
+      "val_transfer_acc": 0.0,
+      "scale": 6.519165251160889,
+      "orth_err": 4.4782956895185904e-14
+    },
+    {
+      "layer_a": 6,
+      "layer_b": 15,
+      "val_transfer_acc": 0.0,
+      "scale": 6.422609782874027,
+      "orth_err": 4.4455364714023093e-14
+    },
+    {
+      "layer_a": 8,
+      "layer_b": 15,
+      "val_transfer_acc": 0.0,
+      "scale": 6.421819561875371,
+      "orth_err": 4.508427951633692e-14
+    },
+    {
+      "layer_a": 10,
+      "layer_b": 15,
+      "val_transfer_acc": 0.0,
+      "scale": 6.4216803410175585,
+      "orth_err": 4.473472342826566e-14
+    },
+    {
+      "layer_a": 12,
+      "layer_b": 15,
+      "val_transfer_acc": 0.0,
+      "scale": 6.4208972388716195,
+      "orth_err": 4.468958784145336e-14
+    },
+    {
+      "layer_a": 14,
+      "layer_b": 15,
+      "val_transfer_acc": 0.0,
+      "scale": 6.419086663578065,
+      "orth_err": 4.484875803461998e-14
+    }
+  ],
+  "elapsed_seconds": 375.5547375679016
+}

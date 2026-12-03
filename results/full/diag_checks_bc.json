@@ -1,0 +1,2260 @@
+{
+  "check_a_part1": {
+    "exact_seed_counts": {
+      "42": {
+        "transfer_hits": 1847,
+        "transfer_total": 6023,
+        "self_swap_hits": 2091,
+        "self_swap_total": 6023
+      },
+      "43": {
+        "transfer_hits": 1885,
+        "transfer_total": 6122,
+        "self_swap_hits": 2217,
+        "self_swap_total": 6122
+      },
+      "44": {
+        "transfer_hits": 1831,
+        "transfer_total": 5968,
+        "self_swap_hits": 2347,
+        "self_swap_total": 5968
+      }
+    },
+    "seed_42_43_44_overlaps": {
+      "42_vs_43": {
+        "shared_test_fact_ids": 75,
+        "test_size_a": 330,
+        "test_size_b": 354,
+        "shared_train_fact_ids": 590
+      },
+      "42_vs_44": {
+        "shared_test_fact_ids": 70,
+        "test_size_a": 330,
+        "test_size_b": 340,
+        "shared_train_fact_ids": 605
+      },
+      "43_vs_44": {
+        "shared_test_fact_ids": 67,
+        "test_size_a": 354,
+        "test_size_b": 340,
+        "shared_train_fact_ids": 588
+      }
+    }
+  },
+  "check_b": {
+    "copy_prone_rule": "answer.strip().lower() in subject.lower()",
+    "copy_prone_counts_per_relation": {
+      "P103": {
+        "all_facts": 919,
+        "all_copy_prone": 2,
+        "both_recalled": 284,
+        "both_recalled_copy_prone": 1,
+        "test_facts": 51,
+        "test_copy_prone": 0,
+        "examples": [
+          {
+            "subject": "Russians",
+            "answer": "Russian"
+          }
+        ]
+      },
+      "P1303": {
+        "all_facts": 513,
+        "all_copy_prone": 0,
+        "both_recalled": 29,
+        "both_recalled_copy_prone": 0,
+        "test_facts": 5,
+        "test_copy_prone": 0,
+        "examples": []
+      },
+      "P140": {
+        "all_facts": 430,
+        "all_copy_prone": 6,
+        "both_recalled": 79,
+        "both_recalled_copy_prone": 2,
+        "test_facts": 10,
+        "test_copy_prone": 0,
+        "examples": [
+          {
+            "subject": "Islam Shah Suri",
+            "answer": "Islam"
+          },
+          {
+            "subject": "Pacific Zen Institute",
+            "answer": "Zen"
+          }
+        ]
+      },
+      "P159": {
+        "all_facts": 756,
+        "all_copy_prone": 82,
+        "both_recalled": 80,
+        "both_recalled_copy_prone": 21,
+        "test_facts": 22,
+        "test_copy_prone": 4,
+        "examples": [
+          {
+            "subject": "Princeton University Press",
+            "answer": "Princeton"
+          },
+          {
+            "subject": "Boston Bolts",
+            "answer": "Boston"
+          },
+          {
+            "subject": "Crystal Palace Baltimore",
+            "answer": "Baltimore"
+          }
+        ]
+      },
+      "P176": {
+        "all_facts": 911,
+        "all_copy_prone": 735,
+        "both_recalled": 313,
+        "both_recalled_copy_prone": 286,
+        "test_facts": 59,
+        "test_copy_prone": 51,
+        "examples": [
+          {
+            "subject": "Toyota Cresta",
+            "answer": "Toyota"
+          },
+          {
+            "subject": "Renault 8",
+            "answer": "Renault"
+          },
+          {
+            "subject": "Yamaha TZR250",
+            "answer": "Yamaha"
+          }
+        ]
+      },
+      "P178": {
+        "all_facts": 579,
+        "all_copy_prone": 220,
+        "both_recalled": 305,
+        "both_recalled_copy_prone": 170,
+        "test_facts": 64,
+        "test_copy_prone": 34,
+        "examples": [
+          {
+            "subject": "Apple A5",
+            "answer": "Apple"
+          },
+          {
+            "subject": "Microsoft Visual Studio",
+            "answer": "Microsoft"
+          },
+          {
+            "subject": "Google Drive",
+            "answer": "Google"
+          }
+        ]
+      },
+      "P27": {
+        "all_facts": 958,
+        "all_copy_prone": 21,
+        "both_recalled": 138,
+        "both_recalled_copy_prone": 1,
+        "test_facts": 27,
+        "test_copy_prone": 1,
+        "examples": [
+          {
+            "subject": "Eric IX of Sweden",
+            "answer": "Sweden"
+          }
+        ]
+      },
+      "P30": {
+        "all_facts": 959,
+        "all_copy_prone": 12,
+        "both_recalled": 100,
+        "both_recalled_copy_prone": 3,
+        "test_facts": 26,
+        "test_copy_prone": 1,
+        "examples": [
+          {
+            "subject": "Bailey Peninsula (Antarctica)",
+            "answer": "Antarctica"
+          },
+          {
+            "subject": "Western Asia",
+            "answer": "Asia"
+          },
+          {
+            "subject": "Central African Republic",
+            "answer": "Africa"
+          }
+        ]
+      },
+      "P36": {
+        "all_facts": 139,
+        "all_copy_prone": 28,
+        "both_recalled": 19,
+        "both_recalled_copy_prone": 2,
+        "test_facts": 3,
+        "test_copy_prone": 0,
+        "examples": [
+          {
+            "subject": "Valencian Community",
+            "answer": "Valencia"
+          },
+          {
+            "subject": "Province of Florence",
+            "answer": "Florence"
+          }
+        ]
+      },
+      "P364": {
+        "all_facts": 751,
+        "all_copy_prone": 15,
+        "both_recalled": 133,
+        "both_recalled_copy_prone": 2,
+        "test_facts": 26,
+        "test_copy_prone": 1,
+        "examples": [
+          {
+            "subject": "Spanish Serenade",
+            "answer": "Spanish"
+          },
+          {
+            "subject": "A Serbian Film",
+            "answer": "Serbian"
+          }
+        ]
+      },
+      "P37": {
+        "all_facts": 891,
+        "all_copy_prone": 32,
+        "both_recalled": 165,
+        "both_recalled_copy_prone": 6,
+        "test_facts": 35,
+        "test_copy_prone": 0,
+        "examples": [
+          {
+            "subject": "Tamil Nadu",
+            "answer": "Tamil"
+          },
+          {
+            "subject": "French Guiana",
+            "answer": "French"
+          },
+          {
+            "subject": "Russian Empire",
+            "answer": "Russian"
+          }
+        ]
+      },
+      "P641": {
+        "all_facts": 318,
+        "all_copy_prone": 0,
+        "both_recalled": 34,
+        "both_recalled_copy_prone": 0,
+        "test_facts": 2,
+        "test_copy_prone": 0,
+        "examples": []
+      }
+    },
+    "pair_counts_before_vs_after": {
+      "P103": {
+        "pairs_before": 1020,
+        "pairs_after_excl_either": 1020,
+        "pairs_after_excl_i_only": 1020,
+        "pairs_after_excl_j_only": 1020
+      },
+      "P1303": {
+        "pairs_before": 8,
+        "pairs_after_excl_either": 8,
+        "pairs_after_excl_i_only": 8,
+        "pairs_after_excl_j_only": 8
+      },
+      "P159": {
+        "pairs_before": 440,
+        "pairs_after_excl_either": 291,
+        "pairs_after_excl_i_only": 360,
+        "pairs_after_excl_j_only": 359
+      },
+      "P176": {
+        "pairs_before": 1180,
+        "pairs_after_excl_either": 16,
+        "pairs_after_excl_i_only": 160,
+        "pairs_after_excl_j_only": 161
+      },
+      "P178": {
+        "pairs_before": 1280,
+        "pairs_after_excl_either": 241,
+        "pairs_after_excl_i_only": 600,
+        "pairs_after_excl_j_only": 546
+      },
+      "P27": {
+        "pairs_before": 540,
+        "pairs_after_excl_either": 498,
+        "pairs_after_excl_i_only": 520,
+        "pairs_after_excl_j_only": 518
+      },
+      "P30": {
+        "pairs_before": 441,
+        "pairs_after_excl_either": 400,
+        "pairs_after_excl_i_only": 421,
+        "pairs_after_excl_j_only": 420
+      },
+      "P36": {
+        "pairs_before": 6,
+        "pairs_after_excl_either": 6,
+        "pairs_after_excl_i_only": 6,
+        "pairs_after_excl_j_only": 6
+      },
+      "P364": {
+        "pairs_before": 408,
+        "pairs_after_excl_either": 365,
+        "pairs_after_excl_i_only": 388,
+        "pairs_after_excl_j_only": 385
+      },
+      "P37": {
+        "pairs_before": 700,
+        "pairs_after_excl_either": 700,
+        "pairs_after_excl_i_only": 700,
+        "pairs_after_excl_j_only": 700
+      }
+    },
+    "total_pairs_before": 6023,
+    "total_pairs_after_excl_either": 3545,
+    "bootstrap_before_ge100": {
+      "total_pairs": 6023,
+      "macro_relations_ge_min_pairs": {
+        "P103": 1020,
+        "P159": 440,
+        "P176": 1180,
+        "P178": 1280,
+        "P27": 540,
+        "P30": 441,
+        "P364": 408,
+        "P37": 700
+      },
+      "excluded_small_relations": {
+        "P1303": 8,
+        "P36": 6
+      },
+      "metrics": {
+        "no_swap": {
+          "hits": 0,
+          "total": 6023,
+          "pooled_acc": 0.0,
+          "pooled_ci95": [
+            0.0,
+            0.0
+          ],
+          "macro_acc": 0.0,
+          "macro_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "fit_a_transfer": {
+          "hits": 1847,
+          "total": 6023,
+          "pooled_acc": 0.30665781172173334,
+          "pooled_ci95": [
+            0.27388176870979314,
+            0.33808911429173705
+          ],
+          "macro_acc": 0.3188703951622701,
+          "macro_ci95": [
+            0.29279482584771493,
+            0.344650663464283
+          ]
+        },
+        "fit_a_self_swap": {
+          "hits": 2091,
+          "total": 6023,
+          "pooled_acc": 0.34716918479163206,
+          "pooled_ci95": [
+            0.31549509606361825,
+            0.37743028200125167
+          ],
+          "macro_acc": 0.36630519440618436,
+          "macro_ci95": [
+            0.3381937489214199,
+            0.3948558763135555
+          ]
+        },
+        "fit_a_random_orth": {
+          "hits": 105,
+          "total": 6023,
+          "pooled_acc": 0.017433172837456417,
+          "pooled_ci95": [
+            0.011871940801045278,
+            0.023965685938921805
+          ],
+          "macro_acc": 0.019302084943826014,
+          "macro_ci95": [
+            0.012136798352172582,
+            0.02813490955844046
+          ]
+        },
+        "fit_a_shuffled_pair": {
+          "hits": 156,
+          "total": 6023,
+          "pooled_acc": 0.02590071392993525,
+          "pooled_ci95": [
+            0.018140800418937616,
+            0.03467762588147964
+          ],
+          "macro_acc": 0.03636453089758631,
+          "macro_ci95": [
+            0.026932915296736446,
+            0.048030149427321145
+          ]
+        },
+        "fit_a_mean_key_mu_b": {
+          "hits": 100,
+          "total": 6023,
+          "pooled_acc": 0.016603021749958494,
+          "pooled_ci95": [
+            0.0090472183362268,
+            0.025104434416232238
+          ],
+          "macro_acc": 0.020293195403161265,
+          "macro_ci95": [
+            0.009359161118637195,
+            0.03317739654926404
+          ]
+        },
+        "fit_b_transfer": {
+          "hits": 1802,
+          "total": 6023,
+          "pooled_acc": 0.29918645193425203,
+          "pooled_ci95": [
+            0.2653055445545199,
+            0.3299656398200674
+          ],
+          "macro_acc": 0.3082926636068633,
+          "macro_ci95": [
+            0.28457729936498677,
+            0.3348292671847885
+          ]
+        },
+        "fit_b_self_swap": {
+          "hits": 2134,
+          "total": 6023,
+          "pooled_acc": 0.35430848414411426,
+          "pooled_ci95": [
+            0.3246096456787595,
+            0.3839335213976017
+          ],
+          "macro_acc": 0.3760758180149949,
+          "macro_ci95": [
+            0.35101512467978274,
+            0.4024305215436028
+          ]
+        },
+        "fit_b_random_orth": {
+          "hits": 90,
+          "total": 6023,
+          "pooled_acc": 0.014942719574962644,
+          "pooled_ci95": [
+            0.0095889208361426,
+            0.021274500765445844
+          ],
+          "macro_acc": 0.016783671328379837,
+          "macro_ci95": [
+            0.009958322293076215,
+            0.025501442173620683
+          ]
+        },
+        "fit_b_shuffled_pair": {
+          "hits": 88,
+          "total": 6023,
+          "pooled_acc": 0.014610659139963473,
+          "pooled_ci95": [
+            0.009012280275502443,
+            0.02154486817878212
+          ],
+          "macro_acc": 0.019496125391444456,
+          "macro_ci95": [
+            0.011205295032904187,
+            0.029853940610844155
+          ]
+        },
+        "fit_b_mean_key_mu_b": {
+          "hits": 82,
+          "total": 6023,
+          "pooled_acc": 0.013614477834965964,
+          "pooled_ci95": [
+            0.007912602279186148,
+            0.02094915565518149
+          ],
+          "macro_acc": 0.017458816860077365,
+          "macro_ci95": [
+            0.00931781871924195,
+            0.029231146480159207
+          ]
+        },
+        "diff_A_minus_B": {
+          "pooled_diff": 0.007471359787481313,
+          "pooled_ci95": [
+            -0.006313523720077021,
+            0.021791741806636563
+          ],
+          "macro_diff": 0.01057773155540681,
+          "macro_ci95": [
+            -0.002069024574824042,
+            0.023345244221533043
+          ]
+        }
+      }
+    },
+    "bootstrap_before_allrels": {
+      "total_pairs": 6023,
+      "macro_relations_ge_min_pairs": {
+        "P103": 1020,
+        "P1303": 8,
+        "P159": 440,
+        "P176": 1180,
+        "P178": 1280,
+        "P27": 540,
+        "P30": 441,
+        "P36": 6,
+        "P364": 408,
+        "P37": 700
+      },
+      "excluded_small_relations": {},
+      "metrics": {
+        "no_swap": {
+          "hits": 0,
+          "total": 6023,
+          "pooled_acc": 0.0,
+          "pooled_ci95": [
+            0.0,
+            0.0
+          ],
+          "macro_acc": 0.0,
+          "macro_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "fit_a_transfer": {
+          "hits": 1847,
+          "total": 6023,
+          "pooled_acc": 0.30665781172173334,
+          "pooled_ci95": [
+            0.27388176870979314,
+            0.33808911429173705
+          ],
+          "macro_acc": 0.3050963161298161,
+          "macro_ci95": [
+            0.2481356170133957,
+            0.3497838956761312
+          ]
+        },
+        "fit_a_self_swap": {
+          "hits": 2091,
+          "total": 6023,
+          "pooled_acc": 0.34716918479163206,
+          "pooled_ci95": [
+            0.31549509606361825,
+            0.37743028200125167
+          ],
+          "macro_acc": 0.4097108221916142,
+          "macro_ci95": [
+            0.37570494298606444,
+            0.4539430907867999
+          ]
+        },
+        "fit_a_random_orth": {
+          "hits": 105,
+          "total": 6023,
+          "pooled_acc": 0.017433172837456417,
+          "pooled_ci95": [
+            0.011871940801045278,
+            0.023965685938921805
+          ],
+          "macro_acc": 0.05294166795506081,
+          "macro_ci95": [
+            0.010686134043441108,
+            0.0854574355592319
+          ]
+        },
+        "fit_a_shuffled_pair": {
+          "hits": 156,
+          "total": 6023,
+          "pooled_acc": 0.02590071392993525,
+          "pooled_ci95": [
+            0.018140800418937616,
+            0.03467762588147964
+          ],
+          "macro_acc": 0.09159162471806906,
+          "macro_ci95": [
+            0.02562623996018664,
+            0.12982333859943884
+          ]
+        },
+        "fit_a_mean_key_mu_b": {
+          "hits": 100,
+          "total": 6023,
+          "pooled_acc": 0.016603021749958494,
+          "pooled_ci95": [
+            0.0090472183362268,
+            0.025104434416232238
+          ],
+          "macro_acc": 0.066234556322529,
+          "macro_ci95": [
+            0.009055055542793098,
+            0.10916832649297058
+          ]
+        },
+        "fit_b_transfer": {
+          "hits": 1802,
+          "total": 6023,
+          "pooled_acc": 0.29918645193425203,
+          "pooled_ci95": [
+            0.2653055445545199,
+            0.3299656398200674
+          ],
+          "macro_acc": 0.30913413088549063,
+          "macro_ci95": [
+            0.23826588359775014,
+            0.3541979354006652
+          ]
+        },
+        "fit_b_self_swap": {
+          "hits": 2134,
+          "total": 6023,
+          "pooled_acc": 0.35430848414411426,
+          "pooled_ci95": [
+            0.3246096456787595,
+            0.3839335213976017
+          ],
+          "macro_acc": 0.4216939877453293,
+          "macro_ci95": [
+            0.37987419328995564,
+            0.4614836693206581
+          ]
+        },
+        "fit_b_random_orth": {
+          "hits": 90,
+          "total": 6023,
+          "pooled_acc": 0.014942719574962644,
+          "pooled_ci95": [
+            0.0095889208361426,
+            0.021274500765445844
+          ],
+          "macro_acc": 0.06342693706270386,
+          "macro_ci95": [
+            0.008912277142027698,
+            0.10552813840782313
+          ]
+        },
+        "fit_b_shuffled_pair": {
+          "hits": 88,
+          "total": 6023,
+          "pooled_acc": 0.014610659139963473,
+          "pooled_ci95": [
+            0.009012280275502443,
+            0.02154486817878212
+          ],
+          "macro_acc": 0.06559690031315554,
+          "macro_ci95": [
+            0.010430775443227243,
+            0.10823730744905079
+          ]
+        },
+        "fit_b_mean_key_mu_b": {
+          "hits": 82,
+          "total": 6023,
+          "pooled_acc": 0.013614477834965964,
+          "pooled_ci95": [
+            0.007912602279186148,
+            0.02094915565518149
+          ],
+          "macro_acc": 0.06396705348806188,
+          "macro_ci95": [
+            0.008449020973747843,
+            0.10735062772267431
+          ]
+        },
+        "diff_A_minus_B": {
+          "pooled_diff": 0.007471359787481313,
+          "pooled_ci95": [
+            -0.006313523720077021,
+            0.021791741806636563
+          ],
+          "macro_diff": -0.004037814755674551,
+          "macro_ci95": [
+            -0.01877373386713785,
+            0.016098046807447964
+          ]
+        }
+      }
+    },
+    "bootstrap_after_excl_copy_ge100": {
+      "total_pairs": 3545,
+      "macro_relations_ge_min_pairs": {
+        "P103": 1020,
+        "P159": 291,
+        "P178": 241,
+        "P27": 498,
+        "P30": 400,
+        "P364": 365,
+        "P37": 700
+      },
+      "excluded_small_relations": {
+        "P1303": 8,
+        "P176": 16,
+        "P36": 6
+      },
+      "metrics": {
+        "no_swap": {
+          "hits": 0,
+          "total": 3545,
+          "pooled_acc": 0.0,
+          "pooled_ci95": [
+            0.0,
+            0.0
+          ],
+          "macro_acc": 0.0,
+          "macro_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "fit_a_transfer": {
+          "hits": 1557,
+          "total": 3545,
+          "pooled_acc": 0.4392101551480959,
+          "pooled_ci95": [
+            0.3998691930089513,
+            0.476368871344806
+          ],
+          "macro_acc": 0.37639096583896237,
+          "macro_ci95": [
+            0.34192022776985437,
+            0.4087734114805957
+          ]
+        },
+        "fit_a_self_swap": {
+          "hits": 1622,
+          "total": 3545,
+          "pooled_acc": 0.4575458392101551,
+          "pooled_ci95": [
+            0.4167008920741494,
+            0.4978905893897461
+          ],
+          "macro_acc": 0.4380747799005253,
+          "macro_ci95": [
+            0.40140209459040377,
+            0.47491854325127764
+          ]
+        },
+        "fit_a_random_orth": {
+          "hits": 77,
+          "total": 3545,
+          "pooled_acc": 0.02172073342736248,
+          "pooled_ci95": [
+            0.013718513885414061,
+            0.031302876480541454
+          ],
+          "macro_acc": 0.022506469476859203,
+          "macro_ci95": [
+            0.0124865568895526,
+            0.03452465574663513
+          ]
+        },
+        "fit_a_shuffled_pair": {
+          "hits": 141,
+          "total": 3545,
+          "pooled_acc": 0.039774330042313115,
+          "pooled_ci95": [
+            0.027747603797364226,
+            0.053471773527580806
+          ],
+          "macro_acc": 0.04430240708799861,
+          "macro_ci95": [
+            0.03257255490654054,
+            0.05759566942437222
+          ]
+        },
+        "fit_a_mean_key_mu_b": {
+          "hits": 83,
+          "total": 3545,
+          "pooled_acc": 0.023413258110014105,
+          "pooled_ci95": [
+            0.0122160541536114,
+            0.03745376415097198
+          ],
+          "macro_acc": 0.025606484110156313,
+          "macro_ci95": [
+            0.0105470332723412,
+            0.044099701165353694
+          ]
+        },
+        "fit_b_transfer": {
+          "hits": 1495,
+          "total": 3545,
+          "pooled_acc": 0.4217207334273625,
+          "pooled_ci95": [
+            0.38095136950277136,
+            0.4616492296407488
+          ],
+          "macro_acc": 0.36625601454022316,
+          "macro_ci95": [
+            0.33438516202184104,
+            0.4000499120210671
+          ]
+        },
+        "fit_b_self_swap": {
+          "hits": 1584,
+          "total": 3545,
+          "pooled_acc": 0.4468265162200282,
+          "pooled_ci95": [
+            0.4043894141737671,
+            0.48788206963435454
+          ],
+          "macro_acc": 0.4400332027923386,
+          "macro_ci95": [
+            0.40672704816706695,
+            0.4740924123383391
+          ]
+        },
+        "fit_b_random_orth": {
+          "hits": 73,
+          "total": 3545,
+          "pooled_acc": 0.02059238363892807,
+          "pooled_ci95": [
+            0.012639321398256713,
+            0.030231827286194154
+          ],
+          "macro_acc": 0.020024689748576064,
+          "macro_ci95": [
+            0.010509660480948804,
+            0.0323890297901384
+          ]
+        },
+        "fit_b_shuffled_pair": {
+          "hits": 79,
+          "total": 3545,
+          "pooled_acc": 0.02228490832157969,
+          "pooled_ci95": [
+            0.013567968670964657,
+            0.03287653144690164
+          ],
+          "macro_acc": 0.024588384492659116,
+          "macro_ci95": [
+            0.013471982311714129,
+            0.038451622136106624
+          ]
+        },
+        "fit_b_mean_key_mu_b": {
+          "hits": 78,
+          "total": 3545,
+          "pooled_acc": 0.022002820874471085,
+          "pooled_ci95": [
+            0.012390723730058516,
+            0.034079663513102494
+          ],
+          "macro_acc": 0.01979811102523201,
+          "macro_ci95": [
+            0.010091354155132178,
+            0.03392107840699268
+          ]
+        },
+        "diff_A_minus_B": {
+          "pooled_diff": 0.017489421720733422,
+          "pooled_ci95": [
+            -0.004088433794246798,
+            0.037071152544593165
+          ],
+          "macro_diff": 0.010134951298739203,
+          "macro_ci95": [
+            -0.007162136563668195,
+            0.027655944407133287
+          ]
+        }
+      }
+    },
+    "per_relation_before": {
+      "no_swap": {
+        "P103": {
+          "hits": 0,
+          "total": 1020,
+          "acc": 0.0
+        },
+        "P1303": {
+          "hits": 0,
+          "total": 8,
+          "acc": 0.0
+        },
+        "P159": {
+          "hits": 0,
+          "total": 440,
+          "acc": 0.0
+        },
+        "P176": {
+          "hits": 0,
+          "total": 1180,
+          "acc": 0.0
+        },
+        "P178": {
+          "hits": 0,
+          "total": 1280,
+          "acc": 0.0
+        },
+        "P27": {
+          "hits": 0,
+          "total": 540,
+          "acc": 0.0
+        },
+        "P30": {
+          "hits": 0,
+          "total": 441,
+          "acc": 0.0
+        },
+        "P36": {
+          "hits": 0,
+          "total": 6,
+          "acc": 0.0
+        },
+        "P364": {
+          "hits": 0,
+          "total": 408,
+          "acc": 0.0
+        },
+        "P37": {
+          "hits": 0,
+          "total": 700,
+          "acc": 0.0
+        }
+      },
+      "fit_a_transfer": {
+        "P103": {
+          "hits": 580,
+          "total": 1020,
+          "acc": 0.5686274509803921
+        },
+        "P1303": {
+          "hits": 4,
+          "total": 8,
+          "acc": 0.5
+        },
+        "P159": {
+          "hits": 30,
+          "total": 440,
+          "acc": 0.06818181818181818
+        },
+        "P176": {
+          "hits": 26,
+          "total": 1180,
+          "acc": 0.022033898305084745
+        },
+        "P178": {
+          "hits": 307,
+          "total": 1280,
+          "acc": 0.23984375
+        },
+        "P27": {
+          "hits": 171,
+          "total": 540,
+          "acc": 0.31666666666666665
+        },
+        "P30": {
+          "hits": 152,
+          "total": 441,
+          "acc": 0.34467120181405897
+        },
+        "P36": {
+          "hits": 0,
+          "total": 6,
+          "acc": 0.0
+        },
+        "P364": {
+          "hits": 163,
+          "total": 408,
+          "acc": 0.39950980392156865
+        },
+        "P37": {
+          "hits": 414,
+          "total": 700,
+          "acc": 0.5914285714285714
+        }
+      },
+      "fit_a_self_swap": {
+        "P103": {
+          "hits": 470,
+          "total": 1020,
+          "acc": 0.46078431372549017
+        },
+        "P1303": {
+          "hits": 8,
+          "total": 8,
+          "acc": 1.0
+        },
+        "P159": {
+          "hits": 146,
+          "total": 440,
+          "acc": 0.33181818181818185
+        },
+        "P176": {
+          "hits": 48,
+          "total": 1180,
+          "acc": 0.04067796610169491
+        },
+        "P178": {
+          "hits": 471,
+          "total": 1280,
+          "acc": 0.36796875
+        },
+        "P27": {
+          "hits": 108,
+          "total": 540,
+          "acc": 0.2
+        },
+        "P30": {
+          "hits": 154,
+          "total": 441,
+          "acc": 0.3492063492063492
+        },
+        "P36": {
+          "hits": 1,
+          "total": 6,
+          "acc": 0.16666666666666666
+        },
+        "P364": {
+          "hits": 197,
+          "total": 408,
+          "acc": 0.48284313725490197
+        },
+        "P37": {
+          "hits": 488,
+          "total": 700,
+          "acc": 0.6971428571428572
+        }
+      },
+      "fit_a_random_orth": {
+        "P103": {
+          "hits": 10,
+          "total": 1020,
+          "acc": 0.00980392156862745
+        },
+        "P1303": {
+          "hits": 3,
+          "total": 8,
+          "acc": 0.375
+        },
+        "P159": {
+          "hits": 3,
+          "total": 440,
+          "acc": 0.006818181818181818
+        },
+        "P176": {
+          "hits": 0,
+          "total": 1180,
+          "acc": 0.0
+        },
+        "P178": {
+          "hits": 30,
+          "total": 1280,
+          "acc": 0.0234375
+        },
+        "P27": {
+          "hits": 0,
+          "total": 540,
+          "acc": 0.0
+        },
+        "P30": {
+          "hits": 20,
+          "total": 441,
+          "acc": 0.045351473922902494
+        },
+        "P36": {
+          "hits": 0,
+          "total": 6,
+          "acc": 0.0
+        },
+        "P364": {
+          "hits": 13,
+          "total": 408,
+          "acc": 0.031862745098039214
+        },
+        "P37": {
+          "hits": 26,
+          "total": 700,
+          "acc": 0.037142857142857144
+        }
+      },
+      "fit_a_shuffled_pair": {
+        "P103": {
+          "hits": 6,
+          "total": 1020,
+          "acc": 0.0058823529411764705
+        },
+        "P1303": {
+          "hits": 5,
+          "total": 8,
+          "acc": 0.625
+        },
+        "P159": {
+          "hits": 1,
+          "total": 440,
+          "acc": 0.0022727272727272726
+        },
+        "P176": {
+          "hits": 0,
+          "total": 1180,
+          "acc": 0.0
+        },
+        "P178": {
+          "hits": 15,
+          "total": 1280,
+          "acc": 0.01171875
+        },
+        "P27": {
+          "hits": 0,
+          "total": 540,
+          "acc": 0.0
+        },
+        "P30": {
+          "hits": 90,
+          "total": 441,
+          "acc": 0.20408163265306123
+        },
+        "P36": {
+          "hits": 0,
+          "total": 6,
+          "acc": 0.0
+        },
+        "P364": {
+          "hits": 11,
+          "total": 408,
+          "acc": 0.02696078431372549
+        },
+        "P37": {
+          "hits": 28,
+          "total": 700,
+          "acc": 0.04
+        }
+      },
+      "fit_a_mean_key_mu_b": {
+        "P103": {
+          "hits": 5,
+          "total": 1020,
+          "acc": 0.004901960784313725
+        },
+        "P1303": {
+          "hits": 4,
+          "total": 8,
+          "acc": 0.5
+        },
+        "P159": {
+          "hits": 0,
+          "total": 440,
+          "acc": 0.0
+        },
+        "P176": {
+          "hits": 0,
+          "total": 1180,
+          "acc": 0.0
+        },
+        "P178": {
+          "hits": 22,
+          "total": 1280,
+          "acc": 0.0171875
+        },
+        "P27": {
+          "hits": 0,
+          "total": 540,
+          "acc": 0.0
+        },
+        "P30": {
+          "hits": 18,
+          "total": 441,
+          "acc": 0.04081632653061224
+        },
+        "P36": {
+          "hits": 0,
+          "total": 6,
+          "acc": 0.0
+        },
+        "P364": {
+          "hits": 26,
+          "total": 408,
+          "acc": 0.06372549019607843
+        },
+        "P37": {
+          "hits": 25,
+          "total": 700,
+          "acc": 0.03571428571428571
+        }
+      },
+      "fit_b_transfer": {
+        "P103": {
+          "hits": 569,
+          "total": 1020,
+          "acc": 0.557843137254902
+        },
+        "P1303": {
+          "hits": 5,
+          "total": 8,
+          "acc": 0.625
+        },
+        "P159": {
+          "hits": 43,
+          "total": 440,
+          "acc": 0.09772727272727273
+        },
+        "P176": {
+          "hits": 24,
+          "total": 1180,
+          "acc": 0.020338983050847456
+        },
+        "P178": {
+          "hits": 333,
+          "total": 1280,
+          "acc": 0.26015625
+        },
+        "P27": {
+          "hits": 80,
+          "total": 540,
+          "acc": 0.14814814814814814
+        },
+        "P30": {
+          "hits": 169,
+          "total": 441,
+          "acc": 0.3832199546485261
+        },
+        "P36": {
+          "hits": 0,
+          "total": 6,
+          "acc": 0.0
+        },
+        "P364": {
+          "hits": 168,
+          "total": 408,
+          "acc": 0.4117647058823529
+        },
+        "P37": {
+          "hits": 411,
+          "total": 700,
+          "acc": 0.5871428571428572
+        }
+      },
+      "fit_b_self_swap": {
+        "P103": {
+          "hits": 401,
+          "total": 1020,
+          "acc": 0.3931372549019608
+        },
+        "P1303": {
+          "hits": 7,
+          "total": 8,
+          "acc": 0.875
+        },
+        "P159": {
+          "hits": 148,
+          "total": 440,
+          "acc": 0.33636363636363636
+        },
+        "P176": {
+          "hits": 77,
+          "total": 1180,
+          "acc": 0.06525423728813559
+        },
+        "P178": {
+          "hits": 514,
+          "total": 1280,
+          "acc": 0.4015625
+        },
+        "P27": {
+          "hits": 93,
+          "total": 540,
+          "acc": 0.17222222222222222
+        },
+        "P30": {
+          "hits": 202,
+          "total": 441,
+          "acc": 0.4580498866213152
+        },
+        "P36": {
+          "hits": 2,
+          "total": 6,
+          "acc": 0.3333333333333333
+        },
+        "P364": {
+          "hits": 192,
+          "total": 408,
+          "acc": 0.47058823529411764
+        },
+        "P37": {
+          "hits": 498,
+          "total": 700,
+          "acc": 0.7114285714285714
+        }
+      },
+      "fit_b_random_orth": {
+        "P103": {
+          "hits": 9,
+          "total": 1020,
+          "acc": 0.008823529411764706
+        },
+        "P1303": {
+          "hits": 4,
+          "total": 8,
+          "acc": 0.5
+        },
+        "P159": {
+          "hits": 3,
+          "total": 440,
+          "acc": 0.006818181818181818
+        },
+        "P176": {
+          "hits": 0,
+          "total": 1180,
+          "acc": 0.0
+        },
+        "P178": {
+          "hits": 18,
+          "total": 1280,
+          "acc": 0.0140625
+        },
+        "P27": {
+          "hits": 0,
+          "total": 540,
+          "acc": 0.0
+        },
+        "P30": {
+          "hits": 11,
+          "total": 441,
+          "acc": 0.024943310657596373
+        },
+        "P36": {
+          "hits": 0,
+          "total": 6,
+          "acc": 0.0
+        },
+        "P364": {
+          "hits": 15,
+          "total": 408,
+          "acc": 0.03676470588235294
+        },
+        "P37": {
+          "hits": 30,
+          "total": 700,
+          "acc": 0.04285714285714286
+        }
+      },
+      "fit_b_shuffled_pair": {
+        "P103": {
+          "hits": 9,
+          "total": 1020,
+          "acc": 0.008823529411764706
+        },
+        "P1303": {
+          "hits": 4,
+          "total": 8,
+          "acc": 0.5
+        },
+        "P159": {
+          "hits": 2,
+          "total": 440,
+          "acc": 0.004545454545454545
+        },
+        "P176": {
+          "hits": 0,
+          "total": 1180,
+          "acc": 0.0
+        },
+        "P178": {
+          "hits": 11,
+          "total": 1280,
+          "acc": 0.00859375
+        },
+        "P27": {
+          "hits": 0,
+          "total": 540,
+          "acc": 0.0
+        },
+        "P30": {
+          "hits": 31,
+          "total": 441,
+          "acc": 0.07029478458049887
+        },
+        "P36": {
+          "hits": 0,
+          "total": 6,
+          "acc": 0.0
+        },
+        "P364": {
+          "hits": 19,
+          "total": 408,
+          "acc": 0.04656862745098039
+        },
+        "P37": {
+          "hits": 12,
+          "total": 700,
+          "acc": 0.017142857142857144
+        }
+      },
+      "fit_b_mean_key_mu_b": {
+        "P103": {
+          "hits": 8,
+          "total": 1020,
+          "acc": 0.00784313725490196
+        },
+        "P1303": {
+          "hits": 4,
+          "total": 8,
+          "acc": 0.5
+        },
+        "P159": {
+          "hits": 0,
+          "total": 440,
+          "acc": 0.0
+        },
+        "P176": {
+          "hits": 0,
+          "total": 1180,
+          "acc": 0.0
+        },
+        "P178": {
+          "hits": 0,
+          "total": 1280,
+          "acc": 0.0
+        },
+        "P27": {
+          "hits": 0,
+          "total": 540,
+          "acc": 0.0
+        },
+        "P30": {
+          "hits": 16,
+          "total": 441,
+          "acc": 0.036281179138321996
+        },
+        "P36": {
+          "hits": 0,
+          "total": 6,
+          "acc": 0.0
+        },
+        "P364": {
+          "hits": 18,
+          "total": 408,
+          "acc": 0.04411764705882353
+        },
+        "P37": {
+          "hits": 36,
+          "total": 700,
+          "acc": 0.05142857142857143
+        }
+      }
+    },
+    "per_relation_after_excl_copy": {
+      "no_swap": {
+        "P103": {
+          "hits": 0,
+          "total": 1020,
+          "acc": 0.0
+        },
+        "P1303": {
+          "hits": 0,
+          "total": 8,
+          "acc": 0.0
+        },
+        "P159": {
+          "hits": 0,
+          "total": 291,
+          "acc": 0.0
+        },
+        "P176": {
+          "hits": 0,
+          "total": 16,
+          "acc": 0.0
+        },
+        "P178": {
+          "hits": 0,
+          "total": 241,
+          "acc": 0.0
+        },
+        "P27": {
+          "hits": 0,
+          "total": 498,
+          "acc": 0.0
+        },
+        "P30": {
+          "hits": 0,
+          "total": 400,
+          "acc": 0.0
+        },
+        "P36": {
+          "hits": 0,
+          "total": 6,
+          "acc": 0.0
+        },
+        "P364": {
+          "hits": 0,
+          "total": 365,
+          "acc": 0.0
+        },
+        "P37": {
+          "hits": 0,
+          "total": 700,
+          "acc": 0.0
+        }
+      },
+      "fit_a_transfer": {
+        "P103": {
+          "hits": 580,
+          "total": 1020,
+          "acc": 0.5686274509803921
+        },
+        "P1303": {
+          "hits": 4,
+          "total": 8,
+          "acc": 0.5
+        },
+        "P159": {
+          "hits": 26,
+          "total": 291,
+          "acc": 0.08934707903780069
+        },
+        "P176": {
+          "hits": 1,
+          "total": 16,
+          "acc": 0.0625
+        },
+        "P178": {
+          "hits": 61,
+          "total": 241,
+          "acc": 0.25311203319502074
+        },
+        "P27": {
+          "hits": 170,
+          "total": 498,
+          "acc": 0.3413654618473896
+        },
+        "P30": {
+          "hits": 141,
+          "total": 400,
+          "acc": 0.3525
+        },
+        "P36": {
+          "hits": 0,
+          "total": 6,
+          "acc": 0.0
+        },
+        "P364": {
+          "hits": 160,
+          "total": 365,
+          "acc": 0.4383561643835616
+        },
+        "P37": {
+          "hits": 414,
+          "total": 700,
+          "acc": 0.5914285714285714
+        }
+      },
+      "fit_a_self_swap": {
+        "P103": {
+          "hits": 470,
+          "total": 1020,
+          "acc": 0.46078431372549017
+        },
+        "P1303": {
+          "hits": 8,
+          "total": 8,
+          "acc": 1.0
+        },
+        "P159": {
+          "hits": 110,
+          "total": 291,
+          "acc": 0.37800687285223367
+        },
+        "P176": {
+          "hits": 1,
+          "total": 16,
+          "acc": 0.0625
+        },
+        "P178": {
+          "hits": 107,
+          "total": 241,
+          "acc": 0.44398340248962653
+        },
+        "P27": {
+          "hits": 107,
+          "total": 498,
+          "acc": 0.21485943775100402
+        },
+        "P30": {
+          "hits": 135,
+          "total": 400,
+          "acc": 0.3375
+        },
+        "P36": {
+          "hits": 1,
+          "total": 6,
+          "acc": 0.16666666666666666
+        },
+        "P364": {
+          "hits": 195,
+          "total": 365,
+          "acc": 0.5342465753424658
+        },
+        "P37": {
+          "hits": 488,
+          "total": 700,
+          "acc": 0.6971428571428572
+        }
+      },
+      "fit_a_random_orth": {
+        "P103": {
+          "hits": 10,
+          "total": 1020,
+          "acc": 0.00980392156862745
+        },
+        "P1303": {
+          "hits": 3,
+          "total": 8,
+          "acc": 0.375
+        },
+        "P159": {
+          "hits": 1,
+          "total": 291,
+          "acc": 0.003436426116838488
+        },
+        "P176": {
+          "hits": 0,
+          "total": 16,
+          "acc": 0.0
+        },
+        "P178": {
+          "hits": 7,
+          "total": 241,
+          "acc": 0.029045643153526972
+        },
+        "P27": {
+          "hits": 0,
+          "total": 498,
+          "acc": 0.0
+        },
+        "P30": {
+          "hits": 17,
+          "total": 400,
+          "acc": 0.0425
+        },
+        "P36": {
+          "hits": 0,
+          "total": 6,
+          "acc": 0.0
+        },
+        "P364": {
+          "hits": 13,
+          "total": 365,
+          "acc": 0.03561643835616438
+        },
+        "P37": {
+          "hits": 26,
+          "total": 700,
+          "acc": 0.037142857142857144
+        }
+      },
+      "fit_a_shuffled_pair": {
+        "P103": {
+          "hits": 6,
+          "total": 1020,
+          "acc": 0.0058823529411764705
+        },
+        "P1303": {
+          "hits": 5,
+          "total": 8,
+          "acc": 0.625
+        },
+        "P159": {
+          "hits": 0,
+          "total": 291,
+          "acc": 0.0
+        },
+        "P176": {
+          "hits": 0,
+          "total": 16,
+          "acc": 0.0
+        },
+        "P178": {
+          "hits": 4,
+          "total": 241,
+          "acc": 0.016597510373443983
+        },
+        "P27": {
+          "hits": 0,
+          "total": 498,
+          "acc": 0.0
+        },
+        "P30": {
+          "hits": 87,
+          "total": 400,
+          "acc": 0.2175
+        },
+        "P36": {
+          "hits": 0,
+          "total": 6,
+          "acc": 0.0
+        },
+        "P364": {
+          "hits": 11,
+          "total": 365,
+          "acc": 0.030136986301369864
+        },
+        "P37": {
+          "hits": 28,
+          "total": 700,
+          "acc": 0.04
+        }
+      },
+      "fit_a_mean_key_mu_b": {
+        "P103": {
+          "hits": 5,
+          "total": 1020,
+          "acc": 0.004901960784313725
+        },
+        "P1303": {
+          "hits": 4,
+          "total": 8,
+          "acc": 0.5
+        },
+        "P159": {
+          "hits": 0,
+          "total": 291,
+          "acc": 0.0
+        },
+        "P176": {
+          "hits": 0,
+          "total": 16,
+          "acc": 0.0
+        },
+        "P178": {
+          "hits": 6,
+          "total": 241,
+          "acc": 0.024896265560165973
+        },
+        "P27": {
+          "hits": 0,
+          "total": 498,
+          "acc": 0.0
+        },
+        "P30": {
+          "hits": 17,
+          "total": 400,
+          "acc": 0.0425
+        },
+        "P36": {
+          "hits": 0,
+          "total": 6,
+          "acc": 0.0
+        },
+        "P364": {
+          "hits": 26,
+          "total": 365,
+          "acc": 0.07123287671232877
+        },
+        "P37": {
+          "hits": 25,
+          "total": 700,
+          "acc": 0.03571428571428571
+        }
+      },
+      "fit_b_transfer": {
+        "P103": {
+          "hits": 569,
+          "total": 1020,
+          "acc": 0.557843137254902
+        },
+        "P1303": {
+          "hits": 5,
+          "total": 8,
+          "acc": 0.625
+        },
+        "P159": {
+          "hits": 36,
+          "total": 291,
+          "acc": 0.12371134020618557
+        },
+        "P176": {
+          "hits": 1,
+          "total": 16,
+          "acc": 0.0625
+        },
+        "P178": {
+          "hits": 68,
+          "total": 241,
+          "acc": 0.2821576763485477
+        },
+        "P27": {
+          "hits": 80,
+          "total": 498,
+          "acc": 0.1606425702811245
+        },
+        "P30": {
+          "hits": 159,
+          "total": 400,
+          "acc": 0.3975
+        },
+        "P36": {
+          "hits": 0,
+          "total": 6,
+          "acc": 0.0
+        },
+        "P364": {
+          "hits": 166,
+          "total": 365,
+          "acc": 0.4547945205479452
+        },
+        "P37": {
+          "hits": 411,
+          "total": 700,
+          "acc": 0.5871428571428572
+        }
+      },
+      "fit_b_self_swap": {
+        "P103": {
+          "hits": 401,
+          "total": 1020,
+          "acc": 0.3931372549019608
+        },
+        "P1303": {
+          "hits": 7,
+          "total": 8,
+          "acc": 0.875
+        },
+        "P159": {
+          "hits": 107,
+          "total": 291,
+          "acc": 0.36769759450171824
+        },
+        "P176": {
+          "hits": 1,
+          "total": 16,
+          "acc": 0.0625
+        },
+        "P178": {
+          "hits": 112,
+          "total": 241,
+          "acc": 0.46473029045643155
+        },
+        "P27": {
+          "hits": 86,
+          "total": 498,
+          "acc": 0.17269076305220885
+        },
+        "P30": {
+          "hits": 180,
+          "total": 400,
+          "acc": 0.45
+        },
+        "P36": {
+          "hits": 2,
+          "total": 6,
+          "acc": 0.3333333333333333
+        },
+        "P364": {
+          "hits": 190,
+          "total": 365,
+          "acc": 0.5205479452054794
+        },
+        "P37": {
+          "hits": 498,
+          "total": 700,
+          "acc": 0.7114285714285714
+        }
+      },
+      "fit_b_random_orth": {
+        "P103": {
+          "hits": 9,
+          "total": 1020,
+          "acc": 0.008823529411764706
+        },
+        "P1303": {
+          "hits": 4,
+          "total": 8,
+          "acc": 0.5
+        },
+        "P159": {
+          "hits": 0,
+          "total": 291,
+          "acc": 0.0
+        },
+        "P176": {
+          "hits": 0,
+          "total": 16,
+          "acc": 0.0
+        },
+        "P178": {
+          "hits": 6,
+          "total": 241,
+          "acc": 0.024896265560165973
+        },
+        "P27": {
+          "hits": 0,
+          "total": 498,
+          "acc": 0.0
+        },
+        "P30": {
+          "hits": 9,
+          "total": 400,
+          "acc": 0.0225
+        },
+        "P36": {
+          "hits": 0,
+          "total": 6,
+          "acc": 0.0
+        },
+        "P364": {
+          "hits": 15,
+          "total": 365,
+          "acc": 0.0410958904109589
+        },
+        "P37": {
+          "hits": 30,
+          "total": 700,
+          "acc": 0.04285714285714286
+        }
+      },
+      "fit_b_shuffled_pair": {
+        "P103": {
+          "hits": 9,
+          "total": 1020,
+          "acc": 0.008823529411764706
+        },
+        "P1303": {
+          "hits": 4,
+          "total": 8,
+          "acc": 0.5
+        },
+        "P159": {
+          "hits": 0,
+          "total": 291,
+          "acc": 0.0
+        },
+        "P176": {
+          "hits": 0,
+          "total": 16,
+          "acc": 0.0
+        },
+        "P178": {
+          "hits": 4,
+          "total": 241,
+          "acc": 0.016597510373443983
+        },
+        "P27": {
+          "hits": 0,
+          "total": 498,
+          "acc": 0.0
+        },
+        "P30": {
+          "hits": 31,
+          "total": 400,
+          "acc": 0.0775
+        },
+        "P36": {
+          "hits": 0,
+          "total": 6,
+          "acc": 0.0
+        },
+        "P364": {
+          "hits": 19,
+          "total": 365,
+          "acc": 0.052054794520547946
+        },
+        "P37": {
+          "hits": 12,
+          "total": 700,
+          "acc": 0.017142857142857144
+        }
+      },
+      "fit_b_mean_key_mu_b": {
+        "P103": {
+          "hits": 8,
+          "total": 1020,
+          "acc": 0.00784313725490196
+        },
+        "P1303": {
+          "hits": 4,
+          "total": 8,
+          "acc": 0.5
+        },
+        "P159": {
+          "hits": 0,
+          "total": 291,
+          "acc": 0.0
+        },
+        "P176": {
+          "hits": 0,
+          "total": 16,
+          "acc": 0.0
+        },
+        "P178": {
+          "hits": 0,
+          "total": 241,
+          "acc": 0.0
+        },
+        "P27": {
+          "hits": 0,
+          "total": 498,
+          "acc": 0.0
+        },
+        "P30": {
+          "hits": 12,
+          "total": 400,
+          "acc": 0.03
+        },
+        "P36": {
+          "hits": 0,
+          "total": 6,
+          "acc": 0.0
+        },
+        "P364": {
+          "hits": 18,
+          "total": 365,
+          "acc": 0.049315068493150684
+        },
+        "P37": {
+          "hits": 36,
+          "total": 700,
+          "acc": 0.05142857142857143
+        }
+      }
+    }
+  },
+  "check_c_p30_p178": {
+    "P30": {
+      "before": {
+        "no_swap": {
+          "hits": 0,
+          "total": 441,
+          "acc": 0.0
+        },
+        "fit_a_transfer": {
+          "hits": 152,
+          "total": 441,
+          "acc": 0.34467120181405897
+        },
+        "fit_a_self_swap": {
+          "hits": 154,
+          "total": 441,
+          "acc": 0.3492063492063492
+        },
+        "fit_a_random_orth": {
+          "hits": 20,
+          "total": 441,
+          "acc": 0.045351473922902494
+        },
+        "fit_a_shuffled_pair": {
+          "hits": 90,
+          "total": 441,
+          "acc": 0.20408163265306123
+        },
+        "fit_a_mean_key_mu_b": {
+          "hits": 18,
+          "total": 441,
+          "acc": 0.04081632653061224
+        },
+        "fit_b_transfer": {
+          "hits": 169,
+          "total": 441,
+          "acc": 0.3832199546485261
+        },
+        "fit_b_self_swap": {
+          "hits": 202,
+          "total": 441,
+          "acc": 0.4580498866213152
+        },
+        "fit_b_random_orth": {
+          "hits": 11,
+          "total": 441,
+          "acc": 0.024943310657596373
+        },
+        "fit_b_shuffled_pair": {
+          "hits": 31,
+          "total": 441,
+          "acc": 0.07029478458049887
+        },
+        "fit_b_mean_key_mu_b": {
+          "hits": 16,
+          "total": 441,
+          "acc": 0.036281179138321996
+        }
+      },
+      "after_excl_copy_prone": {
+        "no_swap": {
+          "hits": 0,
+          "total": 400,
+          "acc": 0.0
+        },
+        "fit_a_transfer": {
+          "hits": 141,
+          "total": 400,
+          "acc": 0.3525
+        },
+        "fit_a_self_swap": {
+          "hits": 135,
+          "total": 400,
+          "acc": 0.3375
+        },
+        "fit_a_random_orth": {
+          "hits": 17,
+          "total": 400,
+          "acc": 0.0425
+        },
+        "fit_a_shuffled_pair": {
+          "hits": 87,
+          "total": 400,
+          "acc": 0.2175
+        },
+        "fit_a_mean_key_mu_b": {
+          "hits": 17,
+          "total": 400,
+          "acc": 0.0425
+        },
+        "fit_b_transfer": {
+          "hits": 159,
+          "total": 400,
+          "acc": 0.3975
+        },
+        "fit_b_self_swap": {
+          "hits": 180,
+          "total": 400,
+          "acc": 0.45
+        },
+        "fit_b_random_orth": {
+          "hits": 9,
+          "total": 400,
+          "acc": 0.0225
+        },
+        "fit_b_shuffled_pair": {
+          "hits": 31,
+          "total": 400,
+          "acc": 0.0775
+        },
+        "fit_b_mean_key_mu_b": {
+          "hits": 12,
+          "total": 400,
+          "acc": 0.03
+        }
+      }
+    },
+    "P178": {
+      "before": {
+        "no_swap": {
+          "hits": 0,
+          "total": 1280,
+          "acc": 0.0
+        },
+        "fit_a_transfer": {
+          "hits": 307,
+          "total": 1280,
+          "acc": 0.23984375
+        },
+        "fit_a_self_swap": {
+          "hits": 471,
+          "total": 1280,
+          "acc": 0.36796875
+        },
+        "fit_a_random_orth": {
+          "hits": 30,
+          "total": 1280,
+          "acc": 0.0234375
+        },
+        "fit_a_shuffled_pair": {
+          "hits": 15,
+          "total": 1280,
+          "acc": 0.01171875
+        },
+        "fit_a_mean_key_mu_b": {
+          "hits": 22,
+          "total": 1280,
+          "acc": 0.0171875
+        },
+        "fit_b_transfer": {
+          "hits": 333,
+          "total": 1280,
+          "acc": 0.26015625
+        },
+        "fit_b_self_swap": {
+          "hits": 514,
+          "total": 1280,
+          "acc": 0.4015625
+        },
+        "fit_b_random_orth": {
+          "hits": 18,
+          "total": 1280,
+          "acc": 0.0140625
+        },
+        "fit_b_shuffled_pair": {
+          "hits": 11,
+          "total": 1280,
+          "acc": 0.00859375
+        },
+        "fit_b_mean_key_mu_b": {
+          "hits": 0,
+          "total": 1280,
+          "acc": 0.0
+        }
+      },
+      "after_excl_copy_prone": {
+        "no_swap": {
+          "hits": 0,
+          "total": 241,
+          "acc": 0.0
+        },
+        "fit_a_transfer": {
+          "hits": 61,
+          "total": 241,
+          "acc": 0.25311203319502074
+        },
+        "fit_a_self_swap": {
+          "hits": 107,
+          "total": 241,
+          "acc": 0.44398340248962653
+        },
+        "fit_a_random_orth": {
+          "hits": 7,
+          "total": 241,
+          "acc": 0.029045643153526972
+        },
+        "fit_a_shuffled_pair": {
+          "hits": 4,
+          "total": 241,
+          "acc": 0.016597510373443983
+        },
+        "fit_a_mean_key_mu_b": {
+          "hits": 6,
+          "total": 241,
+          "acc": 0.024896265560165973
+        },
+        "fit_b_transfer": {
+          "hits": 68,
+          "total": 241,
+          "acc": 0.2821576763485477
+        },
+        "fit_b_self_swap": {
+          "hits": 112,
+          "total": 241,
+          "acc": 0.46473029045643155
+        },
+        "fit_b_random_orth": {
+          "hits": 6,
+          "total": 241,
+          "acc": 0.024896265560165973
+        },
+        "fit_b_shuffled_pair": {
+          "hits": 4,
+          "total": 241,
+          "acc": 0.016597510373443983
+        },
+        "fit_b_mean_key_mu_b": {
+          "hits": 0,
+          "total": 241,
+          "acc": 0.0
+        }
+      }
+    }
+  },
+  "elapsed_s": 194.8864939212799
+}
