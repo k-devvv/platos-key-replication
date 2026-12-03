@@ -2,6 +2,21 @@
 
 Closed-form semi-orthogonal Procrustes rotation + global Frobenius scale for transferring factual subject keys between frozen LLMs under strict **6 GB VRAM** constraints (validated on `Qwen/Qwen2.5-0.5B` → `Qwen/Qwen2.5-1.5B` on CounterFact).
 
+## Verdict & What We Did
+
+**Verdict: Replicated — a single closed-form linear rotation + global scale transfers factual keys across unequal-width frozen models (`85.9%` headline macro retention of the recipient's self-swap ceiling, `96.0%` pooled retention on non-copy-prone facts), with important dataset and split-variance caveats.**
+
+### What We Did & How We Concluded
+
+1. **Filtered all of CounterFact (`21,919` facts) for joint recall:** Tested `Qwen/Qwen2.5-0.5B` (donor) and `Qwen/Qwen2.5-1.5B` (recipient) sequentially on 6 GB VRAM. Dropped `22` relations below `5%` joint recall, keeping `12` relations (`1,679` jointly recalled facts split `60/20/20` strictly by unique subject: `998 train / 351 val / 330 test`).
+2. **Verified hook isolation before measuring transfer:** Confirmed same-subject self-injection produces `0.0` max abs logit diff, the forward hook modifies **exactly 1 token position** (the last subject token via tokenizer `offset_mapping`), and decoded spans match the target subjects.
+3. **Swept layers (`2–12`, extended to `2–18`) & fit closed-form Procrustes:** Fit A (`N=998`) selected `(l_A=5, l_B=9)` (`s=6.5751`). On the unfiltered test set (`6,023` pairs, seed `42`), transfer reached **`30.67%`** vs. `34.72%` self-swap (`88.3%` retention). Extending to **8 seeds (`42–49`)** showed real split variance (`mean = 30.62%`, `sample std = 2.40%`, `range = 26.54%–34.34%`).
+4. **Ruled out lexical & prior shortcuts via controls:** `0/6,023` test pairs shared the same first answer token; no-swap scored `0.00%`, while random-orthogonal (`1.74%`), shuffled-pairing (`2.59%`), and train-mean key $\mu_B$ (`1.66%`) stayed near zero.
+5. **Diagnosed `P176`/`P178` failures & re-evaluated post-exclusion:** Inspecting prompts revealed `92` test facts embed the answer inside the subject string (e.g., `"Fiat Idea" → "Fiat"`; `51/59` in `P176`, `34/64` in `P178`). *Hypothesis:* single-token patching leaves earlier brand tokens readable in context. Excluding copy-prone pairs (`3,545` remaining, seed `42`) and macro-averaging over `7` relations with `>=100` pairs yielded **`37.64%` headline macro transfer** (`95% CI [34.19%, 40.88%]`, **`85.9%`** of `43.81%` self-swap) and **`43.92%` pooled transfer** (`96.0%` of `45.75%` self-swap).
+6. **Tested recall-free alignment (`Fit B`):** Fitting on all `4,858` train subjects regardless of recall (`36.63%` macro / `42.17%` pooled post-exclusion) matched `Fit A` within bootstrap uncertainty (`diff A−B = +1.01%`, `CI [-0.72%, +2.77%]`).
+
+> **Scope limit:** Validated **only** on `Qwen/Qwen2.5-0.5B → Qwen/Qwen2.5-1.5B` (same family/tokenizer, different hidden dimensions `896 → 1536`). Cross-family transfer was not tested.
+
 ![Plato's Key Cross-Model Factual Key Transfer Overview](assets/platos_key_overview.png)
 
 ---
